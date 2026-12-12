@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Website Title</title>
+  
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header id="header">
+    <!-- Navbar content goes here -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    
+    <!-- Brand Logo -->
+     <div class="mylogo">
+        <img src="images/images.png" width="40" alt="">
+    <a href="#hero" class="nav-logo">
+      Einny<span class="logo-dot">.</span>
+    </a>
+     </div>
+     
+
+    <!-- Navigation Links -->
+    <ul class="nav-menu" id="navMenu">
+      <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
+      <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+      <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+      <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+      <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+      <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Right Action & Mobile Toggle -->
+    <div class="nav-actions">
+      <a href="#contact" class="nav-btn">Let's Talk</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+  </header>
+
+  <!-- Main Content -->
+  <section class="hero" id="hero">
+  <div class="hero-container">
+    
+    <!-- Left Column: Content -->
+    <div class="hero-content">
+      <h6 class="hero-tagline animate-up">A world class developer.</h6>
+      <h1 class="hero-title animate-up">I Am Einny</h1>
+
+      <p class="hero-description animate-up">
+        I craft modern, responsive, and user-centric digital experiences. Combining clean code with thoughtful UI/UX design, I turn complex ideas into seamless web applications.
+      </p>
+      <div class="hero-cta animate-up">
+        <a href="#contact" class="btn-hire" id="hireBtn">Hire me</a>
+      </div>
+    </div>
+
+    <!-- Right Column: Transparent Portrait -->
+    <div class="hero-visual animate-fade">
+      <div class="image-glow"></div>
+      <img src="images/images.png" alt="Einny - World Class Developer" class="hero-image" id="heroImage">
+    </div>
+
+  </div>
+</section>
+<section class="about" id="about">
+  <div class="about-container">
+
+    <!-- Left Column: Visual Card & Experience Badge -->
+    <div class="about-visual reveal-left">
+      <div class="about-image-wrapper">
+        <img src="images/about.png" alt="Einny working on UI/UX design" class="about-image">
+        <div class="experience-badge">
+          <span class="badge-number">5+</span>
+          <span class="badge-text">Years of<br>Experience</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Bio, Highlights & Stats -->
+    <div class="about-content reveal-right">
+      <span class="section-tag">About Me</span>
+      <h2 class="section-title">Bridging Aesthetic Design &amp; Clean Engineering</h2>
+      
+      <p class="about-text">
+        I am Einny, a UI/UX designer and frontend developer passionate about turning ambitious concepts into fast, accessible, and visually compelling web applications. From initial wireframes in Figma to pixel-accurate HTML, CSS, and JavaScript architecture, I focus on every micro-interaction.
+      </p>
+      <p class="about-text">
+        My approach blends minimalist design systems with modern web performance—ensuring every interface feels intuitive, cohesive, and built to scale.
+      </p>
+
+      <!-- Key Metrics -->
+      <div class="about-stats">
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="60">0</h3>
+          <span class="stat-label">Projects Completed</span>
+        </div>
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="35">0</h3>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="100">0</h3>
+          <span class="stat-label">% Client Satisfaction</span>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="about-actions">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="assets/Einny-CV.pdf.pdf" target="_blank" download class="btn-outline">Download CV</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="services" id="services">
+  <div class="services-container">
+
+    <!-- Section Header -->
+    <div class="services-header">
+      <span class="section-tag">What I Offer</span>
+      <h2 class="section-title">Tailored Digital Services</h2>
+      <p class="services-subtitle">
+        Specialized UI/UX design and frontend engineering built for startups, brands, and businesses looking for standout web experiences.
+      </p>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="services-grid">
+
+      <!-- Service 01 -->
+      <div class="service-card reveal-service" data-service="UI/UX Product Design">
+        <div class="card-head">
+          <img src="images/uiux.png" alt="UI/UX Product Design wireframes and mobile screens" class="card-head-img">
+          <span class="service-number">01</span>
+        </div>
+
+        <div class="card-body">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+          </div>
+
+          <h3 class="service-title">UI/UX Product Design</h3>
+          <p class="service-desc">
+            Research-backed wireframes, user flows, and high-contrast Figma prototypes engineered to maximize usability and engagement.
+          </p>
+
+          <ul class="service-list">
+            <li>Interactive Figma Prototypes</li>
+            <li>Design Systems &amp; Style Guides</li>
+            <li>Mobile &amp; Web App Interfaces</li>
+          </ul>
+
+          <a href="#contact" class="service-link" data-inquiry="UI/UX Product Design Inquiry">
+            Request Service <span>&rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Service 02 -->
+      <div class="service-card featured reveal-service" data-service="Frontend Web Development">
+        <div class="card-head">
+          <img src="images/nova.png" alt="Frontend web development responsive grid and code" class="card-head-img">
+          <span class="featured-badge">Most Popular</span>
+          <span class="service-number">02</span>
+        </div>
+
+        <div class="card-body">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+          </div>
+
+          <h3 class="service-title">Frontend Web Development</h3>
+          <p class="service-desc">
+            Clean, modular HTML5, CSS3, and JavaScript architecture with fluid micro-interactions and sub-second load performance.
+          </p>
+
+          <ul class="service-list">
+            <li>Responsive Multi-Device Layouts</li>
+            <li>Custom Animations &amp; UI Effects</li>
+            <li>Clean, Maintainable Codebase</li>
+          </ul>
+
+          <a href="#contact" class="service-link" data-inquiry="Frontend Web Development Inquiry">
+            Request Service <span>&rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Service 03 -->
+      <div class="service-card reveal-service" data-service="Brand & Visual Identity">
+        <div class="card-head">
+          <img src="images/frontend.png" alt="Brand identity swatches and geometric design grid" class="card-head-img">
+          <span class="service-number">03</span>
+        </div>
+
+        <div class="card-body">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+          </div>
+
+          <h3 class="service-title">Brand &amp; Visual Identity</h3>
+          <p class="service-desc">
+            Cohesive visual storytelling across web banners, custom logos, and reusable Canva templates tailored to your brand voice.
+          </p>
+
+          <ul class="service-list">
+            <li>Logo &amp; Color Palette Creation</li>
+            <li>Custom Canva Brand Kits</li>
+            <li>Social &amp; Marketing Graphics</li>
+          </ul>
+
+          <a href="#contact" class="service-link" data-inquiry="Brand & Visual Identity Inquiry">
+            Request Service <span>&rarr;</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="skills" id="skills">
+  <div class="skills-container">
+
+    <!-- Section Header -->
+    <div class="skills-header">
+      <span class="section-tag">My Toolkit</span>
+      <h2 class="section-title">Skills &amp; Technologies</h2>
+      <p class="skills-subtitle">
+        A balanced blend of modern frontend engineering and visual design tools used to bring digital products from concept to launch.
+      </p>
+    </div>
+
+    <!-- Category Filter Tabs -->
+    <div class="skills-tabs" role="tablist">
+      <button class="tab-btn active" data-filter="all">All Skills</button>
+      <button class="tab-btn" data-filter="development">Development</button>
+      <button class="tab-btn" data-filter="design">UI/UX &amp; Design</button>
+    </div>
+
+    <!-- Skills Grid -->
+    <div class="skills-grid">
+
+      <!-- Development Skills -->
+      <div class="skill-card" data-category="development">
+        <div class="skill-top">
+          <span class="skill-name">HTML5 &amp; Semantic Markup</span>
+          <span class="skill-percent">98%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" data-width="98%"></div>
+        </div>
+      </div>
+
+      <div class="skill-card" data-category="development">
+        <div class="skill-top">
+          <span class="skill-name">CSS3, Flexbox, Grid &amp; Animations</span>
+          <span class="skill-percent">95%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" data-width="95%"></div>
+        </div>
+      </div>
+
+      <div class="skill-card" data-category="development">
+        <div class="skill-top">
+          <span class="skill-name">JavaScript (ES6+) &amp; DOM</span>
+          <span class="skill-percent">90%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" data-width="90%"></div>
+        </div>
+      </div>
+
+      <div class="skill-card" data-category="development">
+        <div class="skill-top">
+          <span class="skill-name">Responsive &amp; Mobile-First Design</span>
+          <span class="skill-percent">96%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" data-width="96%"></div>
+        </div>
+      </div>
+
+      <!-- Design Skills -->
+      <div class="skill-card" data-category="design">
+        <div class="skill-top">
+          <span class="skill-name">Figma (Wireframing &amp; Prototyping)</span>
+          <span class="skill-percent">94%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" data-width="94%"></div>
+        </div>
+      </div>
+
+      <div class="skill-card" data-category="design">
+        <div class="skill-top">
+          <span class="skill-name">UI/UX Design Systems</span>
+          <span class="skill-percent">92%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" data-width="92%"></div>
+        </div>
+      </div>
+
+      <div class="skill-card" data-category="design">
+        <div class="skill-top">
+          <span class="skill-name">Canva &amp; Visual Branding</span>
+          <span class="skill-percent">95%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" data-width="95%"></div>
+        </div>
+      </div>
+
+      <div class="skill-card" data-category="design">
+        <div class="skill-top">
+          <span class="skill-name">User Flow &amp; Accessibility (WCAG)</span>
+          <span class="skill-percent">88%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" data-width="88%"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="projects" id="projects">
+  <div class="projects-container">
+
+    <!-- Section Header -->
+    <div class="projects-header">
+      <span class="section-tag">Portfolio</span>
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="projects-subtitle">
+        A curated selection of web applications, landing pages, and UI/UX design systems built with precision and creativity.
+      </p>
+    </div>
+
+    <!-- Filter Controls -->
+    <div class="project-filters">
+      <button class="filter-btn active" data-filter="all">All Work</button>
+      <button class="filter-btn" data-filter="web">Web Development</button>
+      <button class="filter-btn" data-filter="uiux">UI/UX Design</button>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <article class="project-card" data-category="web">
+        <div class="project-thumbnail">
+          <img src="images/sas.png" alt="SaaS Analytics Dashboard" class="project-img">
+          <div class="project-overlay">
+            <a href="https://www.youtube.com/watch?v=DWNVg79Jl8k" class="overlay-btn" target="_blank" rel="noopener">Live Demo</a>
+            <a href="#" class="overlay-btn secondary" target="_blank" rel="noopener">Source Code</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS Grid</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <h3 class="project-title">PulseMetrics SaaS Dashboard</h3>
+          <p class="project-desc">
+            A real-time analytics web interface featuring interactive data charts, dark mode theming, and responsive grid layouts.
+          </p>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card" data-category="uiux">
+        <div class="project-thumbnail">
+          <img src="images/nova.png" alt="Fintech Mobile App UI" class="project-img">
+          <div class="project-overlay">
+            <a href="#" class="overlay-btn" target="_blank" rel="noopener">Figma Prototype</a>
+            <a href="#" class="overlay-btn secondary" target="_blank" rel="noopener">Case Study</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="tag">Figma</span>
+            <span class="tag">Design System</span>
+            <span class="tag">UI/UX</span>
+          </div>
+          <h3 class="project-title">NovaPay Mobile Banking App</h3>
+          <p class="project-desc">
+            End-to-end user experience design, wireframing, and interactive component library for a modern digital wallet platform.
+          </p>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card" data-category="web">
+        <div class="project-thumbnail">
+          <img src="images/creative.png" alt="Creative Agency Landing Page" class="project-img">
+          <div class="project-overlay">
+            <a href="#" class="overlay-btn" target="_blank" rel="noopener">Live Demo</a>
+            <a href="#" class="overlay-btn secondary" target="_blank" rel="noopener">Source Code</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">GSAP / JS</span>
+            <span class="tag">Responsive</span>
+          </div>
+          <h3 class="project-title">Aether Creative Studio</h3>
+          <p class="project-desc">
+            High-converting agency website built with smooth scroll animations, glassmorphic cards, and optimized page speed.
+          </p>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+<section class="gallery" id="gallery">
+  <div class="gallery-container">
+
+    <!-- Section Header -->
+    <div class="gallery-header">
+      <span class="section-tag">Visual Showcase</span>
+      <h2 class="section-title">Design &amp; UI Gallery</h2>
+      <p class="gallery-subtitle">
+        Snapshots of interface explorations, component kits, and visual experiments crafted in Figma, Canva, and code.
+      </p>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="gallery-filters" role="tablist">
+      <button class="gallery-filter-btn active" data-filter="all">All Shots</button>
+      <button class="gallery-filter-btn" data-filter="ui">UI Shots</button>
+      <button class="gallery-filter-btn" data-filter="branding">Branding</button>
+      <button class="gallery-filter-btn" data-filter="motion">Motion &amp; Code</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-grid">
+
+      <figure class="gallery-item" data-category="ui" data-caption="Dark Fintech Component Library — Figma">
+        <img src="images/fintechkit.png" alt="Dark fintech component library UI shot" class="gallery-img" loading="lazy">
+        <figcaption class="gallery-caption">
+          <span class="gallery-cat">UI Shots</span>
+          <h3 class="gallery-title">Dark Fintech Kit</h3>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-category="branding" data-caption="Minimalist Brand Identity &amp; Palette System">
+        <img src="images/brandidentity.png" alt="Brand identity color swatches and logo grid" class="gallery-img" loading="lazy">
+        <figcaption class="gallery-caption">
+          <span class="gallery-cat">Branding</span>
+          <h3 class="gallery-title">Brand Identity System</h3>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-category="motion" data-caption="Responsive Grid &amp; Micro-Interaction Study">
+        <img src="images/responsive.png" alt="Responsive web grid and code layout study" class="gallery-img" loading="lazy">
+        <figcaption class="gallery-caption">
+          <span class="gallery-cat">Motion &amp; Code</span>
+          <h3 class="gallery-title">Responsive Layout Study</h3>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-category="ui" data-caption="Mobile Wallet Flow &amp; Card States">
+        <img src="images/mobilewallet.png" alt="Mobile wallet interface screens" class="gallery-img" loading="lazy">
+        <figcaption class="gallery-caption">
+          <span class="gallery-cat">UI Shots</span>
+          <h3 class="gallery-title">Mobile Wallet Flow</h3>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-category="branding" data-caption="Social Campaign &amp; Canva Template Pack">
+        <img src="images/campain.png" alt="Social media campaign graphics in dark slate and blue" class="gallery-img" loading="lazy">
+        <figcaption class="gallery-caption">
+          <span class="gallery-cat">Branding</span>
+          <h3 class="gallery-title">Campaign Visual Pack</h3>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-category="motion" data-caption="Glassmorphic Spotlight Card Experiment">
+        <img src="images/ispotlight.png" alt="Glassmorphic card spotlight effect preview" class="gallery-img" loading="lazy">
+        <figcaption class="gallery-caption">
+          <span class="gallery-cat">Motion &amp; Code</span>
+          <h3 class="gallery-title">Spotlight Card FX</h3>
+        </figcaption>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox Modal -->
+<div class="lightbox" id="galleryLightbox" aria-hidden="true" role="dialog" aria-label="Gallery image preview">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+  <div class="lightbox-content">
+    <img src="" alt="" class="lightbox-img" id="lightboxImg">
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+</div>
+<section class="contact" id="contact">
+  <div class="contact-container">
+
+    <!-- Section Header -->
+    <div class="contact-header">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title">Let's Build Something Great</h2>
+      <p class="contact-subtitle">
+        Have a project idea, UI/UX design task, or frontend role in mind? Drop a message and let's start the conversation.
+      </p>
+    </div>
+
+    <!-- Two-Column Layout -->
+    <div class="contact-grid">
+
+      <!-- Left Column: Direct Contact Info -->
+      <div class="contact-info">
+        <div class="info-card">
+          <div class="info-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </div>
+          <div>
+            <h3 class="info-title">Email</h3>
+            <a href="einnyakter611@gmail.com" class="info-value">einnyakter611@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          </div>
+          <div>
+            <h3 class="info-title">Location</h3>
+            <p class="info-value">Remote &amp; Worldwide</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <div>
+            <h3 class="info-title">Availability</h3>
+            <p class="info-value">Open for Projects &amp; Freelance</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Contact Form -->
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Einny" required>
+            <small class="error-msg" id="nameError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            <small class="error-msg" id="emailError"></small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="UI/UX Design or Web Development" required>
+          <small class="error-msg" id="subjectError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project goals, timeline, and vision..." required></textarea>
+          <small class="error-msg" id="messageError"></small>
+        </div>
+
+        <button type="submit" class="btn-submit" id="submitBtn">Send Message</button>
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+      </form>
+
+    </div>
+
+  </div>
+</section>
+  <!-- Footer -->
+  <footer class="footer">
+  <div class="footer-container">
+    
+    <!-- Brand & Bio -->
+    <div class="footer-brand">
+      <a href="#hero" class="footer-logo">Einny<span class="logo-dot">.</span></a>
+      <p class="footer-tagline">
+        A world class developer crafting modern, responsive, and user-centric web experiences.
+      </p>
+      <div class="social-links">
+        <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+        </a>
+        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="X / Twitter" class="social-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>
+        </a>
+        <a href="mailto:hello@einny.dev" aria-label="Email" class="social-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3 class="footer-heading">Navigation</h3>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+    </div>
+
+    <!-- Services / Focus -->
+    <div class="footer-links">
+      <h3 class="footer-heading">Services</h3>
+      <ul>
+        <li><a href="#contact">UI/UX Design</a></li>
+        <li><a href="#contact">Frontend Architecture</a></li>
+        <li><a href="#contact">Web Applications</a></li>
+        <li><a href="#contact">Design Systems</a></li>
+      </ul>
+    </div>
+
+    <!-- Direct CTA -->
+    <div class="footer-cta">
+      <h3 class="footer-heading">Start a Project</h3>
+      <p>Available for freelance opportunities and full-time collaborations.</p>
+      <a href="#contact" class="footer-btn">Hire Me</a>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    <p>&copy; <span id="currentYear"></span> Einny. All rights reserved.</p>
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+      Back to Top &uarr;
+    </button>
+  </div>
+</footer>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
